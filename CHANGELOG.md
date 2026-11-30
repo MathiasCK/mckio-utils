@@ -1,5 +1,11 @@
 # @mcko/utils
 
+## 0.3.0
+
+### Minor Changes
+
+- [`028c916`](https://github.com/MathiasCK/mcko-utils/commit/028c91659a915b6fb972ac395a48c485a17df0ec) Thanks [@MathiasCK](https://github.com/MathiasCK)! - Add logger
+
 ## 0.2.0
 
 ### Minor Changes
