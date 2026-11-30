@@ -1,6 +1,6 @@
 {
 	"name": "@mckio/utils",
-	"version": "0.3.0",
+	"version": "0.4.0",
 	"description": "Small, dependency-free TypeScript helpers: tryCatch (tuple-style error handling), AsyncReturnType, and a structured JSON logger.",
 	"author": "mathiasck",
 	"license": "MIT",

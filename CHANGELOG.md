@@ -1,5 +1,11 @@
 # @mckio/utils
 
+## 0.4.0
+
+### Minor Changes
+
+- [`068fc73`](https://github.com/MathiasCK/mckio-utils/commit/068fc7307b1b81752e965f6e8beb8128e6e5b46c) Thanks [@MathiasCK](https://github.com/MathiasCK)! - Rename org
+
 ## 0.3.0
 
 ### Minor Changes
