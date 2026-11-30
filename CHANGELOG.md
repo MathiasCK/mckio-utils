@@ -1,5 +1,11 @@
 # @mcko/utils
 
+## 0.2.0
+
+### Minor Changes
+
+- [`b4ca1e6`](https://github.com/MathiasCK/mcko-utils/commit/b4ca1e630ff522e2bef040b69098f72e6609a134) Thanks [@MathiasCK](https://github.com/MathiasCK)! - Add `createLogger` at the new `@mcko/utils/logger` entry point: dependency-free structured JSON logging with level filtering (`level` option → `LOG_LEVEL` → `NODE_ENV`), `child` bindings, and `Error` serialization. Also exports the `Logger`, `LogLevel`, `LogContext` and `LoggerOptions` types and the `isLogLevel` guard.
+
 ## 0.1.0
 
 ### Minor Changes
