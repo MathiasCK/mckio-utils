@@ -10,7 +10,7 @@
  * commit corresponds to.
  *
  * Deliberately self-contained — no imports from `src/` — so it can be copied
- * verbatim into any @mcko package. Per-package config is the two constants
+ * verbatim into any @mckio package. Per-package config is the two constants
  * below; everything else adapts (the build step is skipped when the manifest
  * has no `build` script).
  */

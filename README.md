@@ -1,4 +1,4 @@
-# 🧰 @mcko/utils
+# 🧰 @mckio/utils
 
 Small, dependency-free TypeScript helpers 🪶 — the ones that get retyped in every project.
 
@@ -6,13 +6,13 @@ Small, dependency-free TypeScript helpers 🪶 — the ones that get retyped in 
 | --- | --- | --- |
 | `tryCatch` | function | Await a promise and get `[data, null]` or `[null, error]` instead of a throw |
 | `AsyncReturnType` | type | The resolved return type of an async function |
-| `createLogger` | function | Structured JSON logging with levels, child bindings, and error serialization — from `@mcko/utils/logger` |
+| `createLogger` | function | Structured JSON logging with levels, child bindings, and error serialization — from `@mckio/utils/logger` |
 
 ## 📥 Install
 
 ```bash
-bun add @mcko/utils
-# or: npm i @mcko/utils
+bun add @mckio/utils
+# or: npm i @mckio/utils
 ```
 
 Zero runtime dependencies 📦. Ships compiled ESM + `.d.ts`, so it works in Node, Bun, and any bundler without `transpilePackages`.
@@ -24,7 +24,7 @@ Zero runtime dependencies 📦. Ships compiled ESM + `.d.ts`, so it works in Nod
 Turns a throwing call into a tuple, so the error is a value you handle rather than control flow you wrap.
 
 ```ts
-import { tryCatch } from "@mcko/utils";
+import { tryCatch } from "@mckio/utils";
 
 const [user, error] = await tryCatch(fetchUser(id));
 
@@ -71,7 +71,7 @@ const [data, error] = await tryCatch<Data, ApiError>(api.get("/data"));
 `ReturnType` minus the `Promise` — for deriving a type from an async function instead of declaring it twice.
 
 ```ts
-import type { AsyncReturnType } from "@mcko/utils";
+import type { AsyncReturnType } from "@mckio/utils";
 
 const getUser = async (id: string) => db.user.findFirst({ where: { id } });
 
@@ -87,7 +87,7 @@ One JSON object per line, on `console` 🖨️ — no transport, no dependency, 
 It lives behind its own entry point, so importing the logger doesn't pull it into bundles that only want `tryCatch`:
 
 ```ts
-import { createLogger } from "@mcko/utils/logger";
+import { createLogger } from "@mckio/utils/logger";
 
 const logger = createLogger({ service: "api" });
 
@@ -148,8 +148,8 @@ if (error) {
 ### 🏷️ Types
 
 ```ts
-import type { Logger, LogLevel, LogContext, LoggerOptions } from "@mcko/utils/logger";
-import { isLogLevel } from "@mcko/utils/logger";
+import type { Logger, LogLevel, LogContext, LoggerOptions } from "@mckio/utils/logger";
+import { isLogLevel } from "@mckio/utils/logger";
 ```
 
 `Logger` is the interface to accept when a function should take a logger rather than make one. `isLogLevel` is the guard used internally to vet `LOG_LEVEL` — handy for validating your own config.
