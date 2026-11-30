@@ -1,7 +1,7 @@
 {
 	"name": "@mcko/utils",
 	"version": "0.1.0",
-	"description": "Small, dependency-free TypeScript helpers: tryCatch (tuple-style error handling) and AsyncReturnType.",
+	"description": "Small, dependency-free TypeScript helpers: tryCatch (tuple-style error handling), AsyncReturnType, and a structured JSON logger.",
 	"author": "mathiasck",
 	"license": "MIT",
 	"repository": {
@@ -13,7 +13,10 @@
 		"try-catch",
 		"error-handling",
 		"typescript",
-		"types"
+		"types",
+		"logger",
+		"logging",
+		"structured-logging"
 	],
 	"type": "module",
 	"main": "./dist/index.js",
@@ -23,6 +26,10 @@
 		".": {
 			"types": "./dist/index.d.ts",
 			"default": "./dist/index.js"
+		},
+		"./logger": {
+			"types": "./dist/logger.d.ts",
+			"default": "./dist/logger.js"
 		}
 	},
 	"files": [

@@ -26,7 +26,12 @@ const BRANCH = process.env.RELEASE_BRANCH ?? "main";
  * drops an entry point is the failure mode this guards against. These are build
  * output, so they're also the check that `bun run build` actually ran.
  */
-const REQUIRED_FILES = ["dist/index.js", "dist/index.d.ts"];
+const REQUIRED_FILES = [
+	"dist/index.js",
+	"dist/index.d.ts",
+	"dist/logger.js",
+	"dist/logger.d.ts",
+];
 
 // ── Plumbing ───────────────────────────────────────────────────────────────
 
